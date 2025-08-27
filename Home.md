@@ -1,4 +1,4 @@
-*[SYS-255 Welcome](#sys-255-welcome)
+## [[SYS-255 Welcome]]
 *[Important Links](important-links)
 * [Week 1: Course Overview and Lab Prep](#week-1-course-overview-and-lab-prep)
 * [Week 2: DNS and the ADDS Role](#week-2-dns-and-the-adds-role)
