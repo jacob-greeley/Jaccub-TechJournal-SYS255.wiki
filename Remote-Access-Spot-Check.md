@@ -31,4 +31,4 @@ Snapshot of the DHCP VM
 
 ***
 
-This was a check to make sure I knew how to get onto ProxMox and create snapshots of my VMs I did not run into any issues when doing this
+This was a check to make sure I knew how to get onto Proxmox and create snapshots of my VMs. I did not run into any issues when doing this.
