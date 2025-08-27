@@ -40,19 +40,30 @@
 ## Example: Resolving `www.jacob.net`
 
 ```text
-                     (root)
-                       │
-          ┌────────────┴────────────┐
-          │                         │
-        (.com)                   (.net)   <── TLD Name Servers
-                                   │
-                                   │
-                            jacob.net
-                               │
-             ┌─────────────────┴─────────────────┐
-             │                                   │
-    www.jacob.net                         mail.jacob.net
-   (A record → IP)                       (MX record → mail server)
+# DNS Resolution Journey for `www.jacob.net`
+
+Here’s the flow of how a DNS query works, layer by layer:
+
+```text
+                           (root)
+                             │
+                  "Who handles .net domains?"
+                             │
+                ┌────────────┴────────────┐
+                │                         │
+              (.com)                   (.net)   <── TLD Name Servers
+                                           │
+                     "Who is authoritative for jacob.net?"
+                                           │
+                                     jacob.net
+                                (Authoritative NS)
+                                           │
+                     "What is the A record for www.jacob.net?"
+                                           │
+                         ┌─────────────────┴─────────────────┐
+                         │                                   │
+        www.jacob.net (A record → IP)           mail.jacob.net (MX record → mail server)
+
 ```
 
 # Common DNS Records
