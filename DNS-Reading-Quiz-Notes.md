@@ -51,6 +51,7 @@
              │                                   │
     www.jacob.net                         mail.jacob.net
    (A record → IP)                       (MX record → mail server)
+```
 
 ## Core Function
 - DNS translates a domain name into an IP address  
