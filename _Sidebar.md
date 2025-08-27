@@ -4,4 +4,4 @@
 * [Prox Mox](https://prox01.cyber.local/)
 
 ## Weeks
-[[Week 1 Info]]
+[[Week 1 Page]]
