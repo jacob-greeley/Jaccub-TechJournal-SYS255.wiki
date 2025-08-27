@@ -1,5 +1,9 @@
 # DNS (Domain Name System)
 
+## Core Function
+- DNS translates a domain name into an IP address  
+
+
 ## Why It’s Important
 - Very important and often overlooked  
 - Without it, the internet would collapse  
@@ -21,8 +25,6 @@
 - **Top-Level Domains (TLDs)** – Examples: `.com`, `.net`, `.edu`.
 - **Second-Level Domains (SLDs)** – The name you register, e.g. `jacob` in `jacob.net`.
 - **Subdomains** – Extensions of your SLD, e.g. `www.jacob.net`, `mail.jacob.net`.
-
----
 
 ## DNS Servers
 - **Root Servers** – Direct resolvers to the correct TLD servers.
@@ -52,9 +54,6 @@
     www.jacob.net                         mail.jacob.net
    (A record → IP)                       (MX record → mail server)
 ```
-
-## Core Function
-- DNS translates a domain name into an IP address  
 
 # Common DNS Records
 
