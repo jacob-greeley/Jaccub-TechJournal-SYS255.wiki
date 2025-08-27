@@ -17,5 +17,7 @@ Gateway is 10.0.5.2
 10.0.17.107
 
 
-Other things:
+Other Notes:
+
+Joe Eastman is a very knowledgeable person and I am excited to see where this class takes me
 
