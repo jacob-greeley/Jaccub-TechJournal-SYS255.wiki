@@ -11,17 +11,19 @@ The VMs are located in the top left of the screen on ProxMox
 ***
 
 2. Snapshots of all VMs
-<img width="1241" height="240" alt="Image" src="https://github.com/user-attachments/assets/97571129-ab37-4e2e-9523-26a7298a1faa" />
+
 Snapshot of the firewall VM
+<img width="1241" height="240" alt="Image" src="https://github.com/user-attachments/assets/97571129-ab37-4e2e-9523-26a7298a1faa" />
 
 
-<img width="1240" height="243" alt="Image" src="https://github.com/user-attachments/assets/a8ee06d3-02f0-4041-97f9-e4d51b0fd1c6" />
 Snapshot of the Workstation VM
+<img width="1240" height="243" alt="Image" src="https://github.com/user-attachments/assets/a8ee06d3-02f0-4041-97f9-e4d51b0fd1c6" />
 
 
-<img width="1265" height="218" alt="Image" src="https://github.com/user-attachments/assets/ebe6ed8d-dec6-4261-a238-f140739b47cf" />
 Snapshot of the ad01 VM
+<img width="1265" height="218" alt="Image" src="https://github.com/user-attachments/assets/ebe6ed8d-dec6-4261-a238-f140739b47cf" />
 
 
-<img width="1250" height="254" alt="Image" src="https://github.com/user-attachments/assets/65fd2c9f-b745-44e0-93fe-d45277e65252" />
 Snapshot of the DHCP VM
+<img width="1250" height="254" alt="Image" src="https://github.com/user-attachments/assets/65fd2c9f-b745-44e0-93fe-d45277e65252" />
+
