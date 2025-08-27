@@ -1,4 +1,5 @@
 **Copied From Google Docs**
+
 Jacob Greeley
 SYS-255
 FA25
@@ -27,3 +28,7 @@ Snapshot of the ad01 VM
 Snapshot of the DHCP VM
 <img width="1250" height="254" alt="Image" src="https://github.com/user-attachments/assets/65fd2c9f-b745-44e0-93fe-d45277e65252" />
 
+
+***
+
+This was a check to make sure I knew how to get onto ProxMox and create snapshots of my VMs I did not run into any issues when doing this
