@@ -2,7 +2,7 @@ Week 1 8/25/2025
 
 Things to research:
 
- learn more about infastructor 
+ learn more about Infrastructure
 
 
 Notes:
