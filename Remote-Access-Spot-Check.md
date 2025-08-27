@@ -6,7 +6,7 @@ FA25
 
 Deliverables
 1. Prox Mox w all VMs
-<img width="1243" height="604" alt="Image" src="https://github.com/user-attachments/assets/22b507df-cad5-44c3-8371-1210955ea3f8" />
+<img width="1234" height="773" alt="Image" src="https://github.com/user-attachments/assets/331fbea5-7712-4b10-85ae-c11bdb94c012" />
 The VMs are located in the top left of the screen on ProxMox
 
 ***
@@ -14,19 +14,22 @@ The VMs are located in the top left of the screen on ProxMox
 2. Snapshots of all VMs
 
 Snapshot of the firewall VM
-<img width="1241" height="240" alt="Image" src="https://github.com/user-attachments/assets/97571129-ab37-4e2e-9523-26a7298a1faa" />
+
+<img width="1244" height="245" alt="Image" src="https://github.com/user-attachments/assets/8a0540bd-1b6a-44ec-8c33-9936d2797385" />
 
 
 Snapshot of the Workstation VM
-<img width="1240" height="243" alt="Image" src="https://github.com/user-attachments/assets/a8ee06d3-02f0-4041-97f9-e4d51b0fd1c6" />
+
+<img width="1241" height="246" alt="Image" src="https://github.com/user-attachments/assets/d037accb-31bb-4c08-ad15-05972e12a158" />
 
 
 Snapshot of the ad01 VM
-<img width="1265" height="218" alt="Image" src="https://github.com/user-attachments/assets/ebe6ed8d-dec6-4261-a238-f140739b47cf" />
+<img width="1247" height="381" alt="Image" src="https://github.com/user-attachments/assets/c18fc91b-46b5-4a32-8b07-fb9dc7f3b852" />
+
 
 
 Snapshot of the DHCP VM
-<img width="1250" height="254" alt="Image" src="https://github.com/user-attachments/assets/65fd2c9f-b745-44e0-93fe-d45277e65252" />
+<img width="1246" height="223" alt="Image" src="https://github.com/user-attachments/assets/33c1cf27-6db9-4d7b-9def-61755718855a" />
 
 
 ***
