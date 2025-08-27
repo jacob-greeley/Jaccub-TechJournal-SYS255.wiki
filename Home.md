@@ -2,9 +2,6 @@
 Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from Joe Eastman's SYS-255 course at Champlain College. Materials might be copied from my notes, textbooks, online websites, and Champlain College's database. If I do use AI proper credit will be given.
 **Please reach out to me before copying this wiki due to the risk of potentially committing plagiarism and other issues**
 
-# Important Links
-* [Prox Mox](https://prox01.cyber.local/)
-
 ---
 
 # Week 1: Course Overview and Lab Prep
