@@ -44,7 +44,6 @@
 
 Here’s the flow of how a DNS query works, layer by layer:
 
-```text
                            (root)
                              │
                   "Who handles .net domains?"
