@@ -1,4 +1,4 @@
 # SYS-255 Tech Journal
 ## Important Links
-[[home]]
+*[[home]]
 * [Prox Mox](https://prox01.cyber.local/)
