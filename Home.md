@@ -10,6 +10,7 @@ Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from
 * [[Class Notes Week 1]]
 * [[Remote Access Spot Check]]
 * [[Lab 01| Environment Setup]]
+* [[DNS Quiz Notes]
 
 # Week 2: DNS and the ADDS Role
 
