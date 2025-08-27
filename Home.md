@@ -1,36 +1,40 @@
 # SYS-255 Welcome
-
-## Important Links
+Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from Joe Eastman's SYS-255 course at Champlain College. Materials might be copied from my notes, textbooks, online websites, and Champlain College's database.
+**Please reach out to me before copying this wiki due to the risk of potentially committing plagiarism and other issues**
+# Important Links
 * [[Important Links]]
 
 ---
 
-## Week 1: Course Overview and Lab Prep
+# Week 1: Course Overview and Lab Prep
+* [[Class Notes]]
+* [[Remote Access Spot Check]]
+* [[Lab 01| Environment Setup]]
 
-## Week 2: DNS and the ADDS Role
+# Week 2: DNS and the ADDS Role
 
-## Week 3: Linux
+# Week 3: Linux
 
-## Week 4: DHCP
+# Week 4: DHCP
 
-## Week 5: ADDS
+# Week 5: ADDS
 
-## Week 6: Assessment
+# Week 6: Assessment
 
-## Week 7: Server Core and File Services
+# Week 7: Server Core and File Services
 
-## Week 8: Apache
+# Week 8: Apache
 
-## Week 9: Bash
+# Week 9: Bash
 
-## Week 10: Powershell
+# Week 10: Powershell
 
-## Week 11: Linux Assessment
+# Week 11: Linux Assessment
 
-## Week 12: Automation
+# Week 12: Automation
 
-## Week 13: Advanced File Transfer
+# Week 13: Advanced File Transfer
 
-## Week 14: Troubleshooting + Review
+# Week 14: Troubleshooting + Review
 
-## Week 15: Final Assessment
+# Week 15: Final Assessment
