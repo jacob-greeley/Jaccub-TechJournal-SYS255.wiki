@@ -2,3 +2,6 @@
 ## Important Links
 * [[Home]]
 * [Prox Mox](https://prox01.cyber.local/)
+
+## Weeks
+[[Week 1 Info]]
