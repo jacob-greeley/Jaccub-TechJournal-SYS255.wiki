@@ -7,7 +7,7 @@ Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from
 ---
 
 # Week 1: Course Overview and Lab Prep
-* [[Class Notes]]
+* [[Class Notes Week 1]]
 * [[Remote Access Spot Check]]
 * [[Lab 01| Environment Setup]]
 
