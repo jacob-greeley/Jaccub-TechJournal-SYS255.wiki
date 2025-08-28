@@ -17,7 +17,7 @@ The image below was taken from the Instructions for this lab, which shows the ba
 
 ### Step 1: Check the Network Adapters
 
-*vTo check Network Adapters on both wks01 and fw01 click on either one in ProxMox then Hardware > Network Device
+* To check Network Adapters on both wks01 and fw01 click on either one in ProxMox then Hardware > Network Device
 
 ***
 
