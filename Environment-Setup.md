@@ -65,4 +65,67 @@ If prompted for an optional interface, just select <ENTER>
 
 <img width="380" height="93" alt="Image" src="https://github.com/user-attachments/assets/7ca83044-ae18-433a-bdfd-21e94e903c06" />
 
+when prompted to procee
 
+
+### Step 3: Set interface IP address
+
+* Select option 2 to set interface IP Address then do the following
+
+```
+Select 1 to pick the WAN interface
+Do not use DHCP for the WAN IPv4 address
+Enter your Assigned WAN IP (Mine is 10.0.17.107)
+You are using a 24 bit subnet mask
+For the WAN, your upstream gateway is 10.0.17.2
+Use the gateway as your IPv4 name server as well
+respond no when asked about DHCP.
+Press <ENTER> to bypass IPv6 configuration
+Do not enable DHCP server on WAN
+When asked about HTTP for the GUI, respond no (we want to use secure https)
+
+```
+* Then select option 2 again to configure the other Interface's IP address
+
+```
+Select 2 to pick the LAN interface
+We are not using DHCP
+Your LAN IP Address is 10.0.5.2.  
+You are using a 24 bit subnet mask
+You do not have an upstream LAN gateway Press <ENTER>
+No DHCPv6
+Press <ENTER> to bypass IPv6 configuration
+Do not enable a LAN DHCP Server
+Do not revert to HTTP
+
+```
+
+### Step 3: Setting up Windows Client - wks01
+
+* This is a pretty straightforward step but I will still go over it 
+* We already configured the  network configuration so we can jump right in the machine
+* I had to change the name of my machine to wks01-jacob to do this I took the following steps
+
+```
+Open File Explorer
+Right-click on “This PC”
+Click “Properties”
+Click on “Change Settings”
+Click “Change” next to “To rename this computer…”
+Then type: wks01-yourfirstname
+Check “firstname” to your real first name.
+
+```
+* I also had to set up a new local admin account, so I did the following steps
+
+```
+Right-click on the Windows Icon (Bottom Left)
+Click Run
+Type 'lusrmgr.msc'
+Click the Users Folder
+Right-click anywhere in the folder and click New User
+Fill out Username/Full name/Description/ Password and Confirm Password
+Unclick 'User must change password at next logon and click 'Password never expires'
+Click Create
+
+```
