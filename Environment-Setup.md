@@ -63,6 +63,6 @@ If prompted for an optional interface, just select <ENTER>
 
 * If you were successful, it should look something like this
 
-<img width="757" height="185" alt="Image" src="https://github.com/user-attachments/assets/7ca83044-ae18-433a-bdfd-21e94e903c06" />
+<img width="380" height="93" alt="Image" src="https://github.com/user-attachments/assets/7ca83044-ae18-433a-bdfd-21e94e903c06" />
 
 
