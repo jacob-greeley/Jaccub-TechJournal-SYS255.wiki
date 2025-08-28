@@ -54,11 +54,11 @@ The image below was taken from the Instructions for this lab, which shows the ba
 * First the interfaces should be assigned in the same order as they appeared in the previous step, to double check and match the network interface addresses, look back at the earlier 2 MAC addresses of the fw01's interfaces (BC:24:11:BD:51:F3 and BC:24:11:81:3B:FA for me)
 
 * Enter option 1 then do the following
-''' 
+```
 Do not configure VLANs now
 The WAN interface name should be changed 
 The LAN interface name should be changed 
 If prompted for an optional interface, just select <ENTER>
-'''
+```
 
 
