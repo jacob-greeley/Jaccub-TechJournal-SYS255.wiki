@@ -51,14 +51,18 @@ The image below was taken from the Instructions for this lab, which shows the ba
 * Step 2: I had to Assign Interfaces 
 **Do not miss this step, I originally did, and I was confused why nothing would connect to the Internet**
 
-* First the interfaces should be assigned in the same order as they appeared in the previous step, to double check and match the network interface addresses, look back at the earlier 2 MAC addresses of the fw01's interfaces (BC:24:11:BD:51:F3 and BC:24:11:81:3B:FA for me)
+* First, the interfaces should be assigned in the same order as they appeared in the previous step, to double check and match the network interface addresses, look back at the earlier 2 MAC addresses of the fw01's interfaces (BC:24:11:BD:51:F3 and BC:24:11:81:3B:FA for me)
 
-* Enter option 1 then do the following
+* Enter option 1, then do the following
 ```
 Do not configure VLANs now
-The WAN interface name should be changed 
-The LAN interface name should be changed 
+**The WAN interface name should be changed** 
+**The LAN interface name should be changed** 
 If prompted for an optional interface, just select <ENTER>
 ```
+
+* If you were successful, it should look something like this
+
+<img width="757" height="185" alt="Image" src="https://github.com/user-attachments/assets/7ca83044-ae18-433a-bdfd-21e94e903c06" />
 
 
