@@ -12,6 +12,19 @@ The image below was taken from the Instructions for this lab, which shows the ba
 
 ***
 
-## Steps In Lab-01| Enviroment Setup
+## Steps In Lab-01 | Enviroment Setup
+
+### Step 1: Check the Network Adapters
+
+*To check Network Adapters on both wks01 and fw01 click on either one in ProxMox then Hardware > Network Device
+
+***
+
+*I made sure that (net0) was set to SYS01000 (SYS-255-01-WAN) and have to remember the MAC BC:24:11:BD:51:F3
+
+<img width="1211" height="359" alt="Image" src="https://github.com/user-attachments/assets/3d58440d-280d-4718-887a-31233492ee8f" />
+
+***
+
 
 
