@@ -175,11 +175,12 @@ System / User Manager:  Set Root Password (I personally did not do this step, bu
 ## Things I did not know 
 
 In deliverable 1 on pfsense it wanted me to type “ping -c 1 [champlain.edu](http://champlain.edu/)” I do not know what this command does but I can assume before research it has something to do with the count of how many times it trys to ping [champlain.edu](http://champlain.edu/). After researching it turns out I was correct for the most part the actually defintition pulled from freepsd which is what pfsense is based on states 
-“
+```
 -c count
 	       Stop after sending (and receiving) count	ECHO_RESPONSE packets.
 	       If this option is not specified,	ping will operate until	interrupted.
-“
+```
+This just means that it will stop after sending and receiving the number of packets that you tell it.
 
 I also did not know what exactly an upstream gateway is. After researching, I realized that on a firewall, it will treat this interface like a WAN connection, which means that it will handle things like Network Address Translation (NAT) and other WAN-related functions. So basically, the Upstream gateway tells pfSense where to go (ISP/Router) 
 
