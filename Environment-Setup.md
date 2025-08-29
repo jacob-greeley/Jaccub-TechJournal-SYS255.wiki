@@ -144,3 +144,50 @@ Fill out with correct information
 ```
 * It should look something like this after filling out:
 <img width="351" height="405" alt="Image" src="https://github.com/user-attachments/assets/b884fdb8-905b-4cf0-89d1-d748405da01a" />
+
+**You might notice at this point your system does not have a connections, that is okay**
+
+### Step 4: Setting Up Pfsense on the Browser
+
+* Go to 10.0.5.2 
+Default Username and password are
+```
+Usr: admin
+pswd: pfsense
+```
+After logging in, make your way to the wizard and do the following
+
+```
+System Wizard: General Information
+Hostname: fw1-jacob
+Domain: jacob.local
+Primary DNS: 8.8.8.8
+System Wizard:  Configure WAN Interface
+RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
+System / User Manager:  Set Root Password (I personally did not do this step, but it is up to you!)
+
+```
+
+**It should be all setup now you can test it easily by going to a website on Google!**
+
+***
+
+## Things I did not know 
+
+In deliverable 1 on pfsense it wanted me to type “ping -c 1 [champlain.edu](http://champlain.edu/)” I do not know what this command does but I can assume before research it has something to do with the count of how many times it trys to ping [champlain.edu](http://champlain.edu/). After researching it turns out I was correct for the most part the actually defintition pulled from freepsd which is what pfsense is based on states 
+“
+-c count
+	       Stop after sending (and receiving) count	ECHO_RESPONSE packets.
+	       If this option is not specified,	ping will operate until	interrupted.
+“
+
+I also did not know what exactly an upstream gateway is. After researching, I realized that on a firewall, it will treat this interface like a WAN connection, which means that it will handle things like Network Address Translation (NAT) and other WAN-related functions. So basically, the Upstream gateway tells pfSense where to go (ISP/Router) 
+
+One other thing that I really did not understand was why when setting up Pfsense through the browser the instructions asked for the Primary DNS to be 8.8.8.8 ([google.com](http://google.com/)), after researching it turns out that 8.8.8.8 is the DNS server of Google which means that Google provides the DNS and maintenance of this service, which does make it more reliable than other DNS servers since it is maintained bu one of the biggest IT companies of the world. I do believe that I could use any other DNS provider's IP, but Google’s DNS server is just more convenient to use. I originally thought that 8.8.8.8 was just Google’s actual IP address, not their DNS server.
+
+*** 
+
+## Links Used
+
+[ProxMox](https://prox01.cyber.local)
+
