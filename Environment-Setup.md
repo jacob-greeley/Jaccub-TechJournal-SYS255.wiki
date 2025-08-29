@@ -195,11 +195,9 @@ One other thing that I really did not understand was why when setting up Pfsense
 [Lab01 Instructions](https://docs.google.com/document/d/1F5cKTr2KvREeJTosFjZFiitgOSefjVZeOyO6XptOhPs/edit?tab=t.0)
 
 
-[FreeBsd](https://man.freebsd.org/cgi/man.cgi?query=ping&apropos=0&sektion=8&manpath=FreeBSD+14.3-RELEASE+and+Ports&arch=default&format=html)
-
-**to learn about ping -c on pfSense**
+[FreeBsd](https://man.freebsd.org/cgi/man.cgi?query=ping&apropos=0&sektion=8&manpath=FreeBSD+14.3-RELEASE+and+Ports&arch=default&format=html) **to learn about ping -c on pfSense**
 
 
-[Chat GPT](https://chatgpt.com/share/68b0f2bd-075c-8012-8c13-4ac5a2e5f60f)
 
-**Any Conversations I had with ChatGpt to help problem solve my issues**
+
+[Chat GPT](https://chatgpt.com/share/68b0f2bd-075c-8012-8c13-4ac5a2e5f60f) **Any Conversations I had with ChatGpt to help problem solve my issues**
