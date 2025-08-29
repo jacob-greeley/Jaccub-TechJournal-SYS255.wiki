@@ -129,3 +129,18 @@ Unclick 'User must change password at next logon and click 'Password never expir
 Click Create
 
 ```
+
+* Next thing I had to do was take care of the IP on the workstation to do that I did the following:
+
+```
+Right-click on the bottom right Ethernet Icon
+Click Open Network & Internet settings
+Click 'Change adapter options'
+Right-click Ethernet
+Click Properties
+Click Internet Protocol Version 4 (TCP/IPv4)
+Fill out with correct information
+
+```
+* It should look something like this after filling out:
+<img width="351" height="405" alt="Image" src="https://github.com/user-attachments/assets/b884fdb8-905b-4cf0-89d1-d748405da01a" />
