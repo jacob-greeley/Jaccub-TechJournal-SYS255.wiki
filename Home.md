@@ -11,6 +11,7 @@ Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from
 * [[DNS Reading/Quiz Notes]]
 
 # Week 2: DNS and the ADDS Role
+* [[Class Notes Week 2]]
 
 # Week 3: Linux
 
