@@ -1,8 +1,7 @@
-##  **Important stuff**
+* **Important stuff**
 
 
 
-## Stuff to Jot
+* Stuff to Jot
 
-
-## Other Snickerdoodles
+* Other Snickerdoodles
