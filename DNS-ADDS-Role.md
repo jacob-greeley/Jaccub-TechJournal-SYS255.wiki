@@ -79,11 +79,14 @@ From DNS Manager select New Host (A or AAAA name)
 
 Add a reference to fw01
 
+```
 Host: fw01-jacob
 
 Ip address: 10.0.5.2
 
 Click "Create associated (PTR) record"
+
+```
 
 We now need to create a reverse lookup zone so we can resolve a hostname by IP address
 
