@@ -26,7 +26,7 @@ _
 Then make sure you change the name of the computer to ad01-jacob
 
 When you are done doing both of these, it should look something like this:
-<img width="1021" height="1021" alt="Image" src="https://github.com/user-attachments/assets/3195dd38-f7fd-4bdb-935c-4aa70d4261e6" />
+<img width="1025" height="564" alt="Image" src="https://github.com/user-attachments/assets/62c3e5fc-8699-4adb-a6a3-cbf0ba140582" />
 
 
 ### Step 2
