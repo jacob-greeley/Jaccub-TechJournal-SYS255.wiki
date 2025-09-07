@@ -1,6 +1,6 @@
-**Important Links For Lab 01**
+**Important Links For Lab 02**
 
-[Instructions](https://docs.google.com/document/d/1F5cKTr2KvREeJTosFjZFiitgOSefjVZeOyO6XptOhPs/edit?tab=t.0#heading=h.23gysb7e448l)
+[Instructions](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?tab=t.0#heading=h.rpfcmc5xbuy4)
 
 ***
 
@@ -148,4 +148,4 @@ After some research, it is Microsoft's way of organizing all the different compu
 
 [Info about Forests](https://serveracademy.com/blog/what-is-an-active-directory-forest/)
 
-[Instructions](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?tab=t.0#heading=h.rpfcmc5xbuy4)
+
