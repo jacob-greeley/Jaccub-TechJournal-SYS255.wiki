@@ -18,8 +18,11 @@ Connect the AD to the network using the following information
 
 
 _IP Address:  10.0.5.5_
+
 _Netmask: 255.255.255.0_
+
 _Gateway 10.0.5.2 _
+
 _DNS 10.0.5.2_
 
 
