@@ -2,6 +2,6 @@
 ## Important Links
 * [[Home]]
 * [Prox Mox](https://prox01.cyber.local/)
-
+* [[Template for Labs]]
 ## Weeks
 [[Week 1 Page]]
