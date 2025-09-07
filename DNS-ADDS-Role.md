@@ -16,7 +16,8 @@ This lab felt like another simple refresher on setting up an active domain on a 
 
 Connect the AD to the network using the following information
 
-_IP Address:  10.0.5.5
+_
+IP Address:  10.0.5.5
 Netmask: 255.255.255.0
 Gateway 10.0.5.2 
 DNS 10.0.5.2
@@ -25,7 +26,7 @@ _
 Then make sure you change the name of the computer to ad01-jacob
 
 When you are done doing both of these, it should look something like this:
-<img width="1021" height="919" alt="Image" src="https://github.com/user-attachments/assets/3195dd38-f7fd-4bdb-935c-4aa70d4261e6" />
+<img width="1021" height="1021" alt="Image" src="https://github.com/user-attachments/assets/3195dd38-f7fd-4bdb-935c-4aa70d4261e6" />
 
 
 ### Step 2
