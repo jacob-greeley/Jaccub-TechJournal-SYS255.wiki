@@ -141,8 +141,8 @@ After some research, it is Microsoft's way of organizing all the different compu
 
 ## Links Used
 
-[[Claude AI]](https://claude.ai/share/ed234f65-8cb8-4096-84ac-186e57584e9d)
+[Claude AI](https://claude.ai/share/ed234f65-8cb8-4096-84ac-186e57584e9d)
 
-[[Info about Forests]](https://serveracademy.com/blog/what-is-an-active-directory-forest/)
+[Info about Forests](https://serveracademy.com/blog/what-is-an-active-directory-forest/)
 
-[[Instructions]](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?tab=t.0#heading=h.rpfcmc5xbuy4)
+[Instructions](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?tab=t.0#heading=h.rpfcmc5xbuy4)
