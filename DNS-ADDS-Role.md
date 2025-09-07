@@ -16,12 +16,12 @@ This lab felt like another simple refresher on setting up an active domain on a 
 
 Connect the AD to the network using the following information
 
-_
-IP Address:  10.0.5.5
-Netmask: 255.255.255.0
-Gateway 10.0.5.2 
-DNS 10.0.5.2
-_
+
+_IP Address:  10.0.5.5_
+_Netmask: 255.255.255.0_
+_Gateway 10.0.5.2 _
+_DNS 10.0.5.2_
+
 
 Then make sure you change the name of the computer to ad01-jacob
 
