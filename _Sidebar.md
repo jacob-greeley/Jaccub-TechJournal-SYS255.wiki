@@ -4,6 +4,6 @@
 * [Prox Mox](https://prox01.cyber.local/)
 * [[Template for Labs]]
 ## Weeks
-[[Week 1 Page]]
+* [[Week 1 Page]]
 
-[[Week 2 Page]]
+* [[Week 2 Page]]
