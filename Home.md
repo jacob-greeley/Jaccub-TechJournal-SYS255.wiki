@@ -12,7 +12,7 @@ Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from
 
 # Week 2: DNS and the ADDS Role
 * [[Class Notes Week 2]]
-* [[Lab 02| DNS + ADDS Role]]
+* [[Lab 02]]
 * [[A Deeper Look at DNS]]
 
 # Week 3: Linux
