@@ -1,6 +1,4 @@
-**Important Links For Lab 02**
 
-[Instructions](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit?tab=t.0#heading=h.rpfcmc5xbuy4)
 
 ***
 
