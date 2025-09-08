@@ -16,6 +16,7 @@ Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from
 * [[A Deeper Look at DNS]]
 
 # Week 3: Linux
+*[[Class Notes Week 3]]
 
 # Week 4: DHCP
 
