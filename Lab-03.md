@@ -32,7 +32,7 @@ sudo nmcli con mod ens18 ipv4.dns "10.0.5.5"
 sudo nmcli con mod ens18 ipv4.dns-search "jacob.local"
 sudo nmcli con mod ens18 ipv4.method manual
 ```
-After connecting, ping google.com to test, then create a PTR record and an A record
+After connecting, ping google.com to test, then create a PTR record and an A record on the AD just like the previous lab
 
 
 ***
