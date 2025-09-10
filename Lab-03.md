@@ -1,11 +1,12 @@
 ## Overview of Lab 03 | Linux
 
-This lab is a very simple lab so the tech journal might be a little light but I will still try to include everything I learned. This lab I set up and configured rocky linux which will eventually be a DHCP server to the network and added PTR and A records to my AD.
+This lab is very simple, so the tech journal might be a little light, but I will still try to include everything I learned. In this lab, I set up and configured Rocky Linux, which will eventually be a DHCP server to the network, and added PTR and A records to my AD.
 
 
 
 ***
 ## Useful commands
+Creates a user account, gives password, then adds the user to the wheel group
 ```bash
 sudo useradd -m username
 passwd username
@@ -47,7 +48,7 @@ df [option] [filesystem]
 
 -T Display the file system type along with other information
 ```
-This command allows user to check disk space usage on a filesystem. When it is used without arguments, df provides a summary of disk space usage
+This command allows users to check disk space usage on a filesystem. When it is used without arguments, df provides a summary of disk space usage
 
 du command
 ```bash
@@ -78,11 +79,14 @@ This command estimates and displays the disk space usage of files and directorie
 
 ^foo^bar  Run the previous command replacing foo with bar
 ```
-This seems like a very useful command that is very important. it re-executes the last command and if you know the command number you can use the !n form, where n is the command number. Command numbers can be determined from the history command. This command is good to save time and not have to retype out the same command.
+This seems like a very useful command that is very important. It re-executes the last command, and if you know the command number, you can use the !n form, where n is the command number. Command numbers can be determined from the history command. This command is good to save time and not have to retype the same command.
 
 ## Other Things I did not know
 
-I think that overall this lab was pretty straight forward for the most part originally when starting I did not read anything and created the user account and then tried to update linux but it did not work because I obviously had to connect the system to the network. Through this lab I was able to find a lot of websites pertaining to bash and linux commands, it got me thinking that I should start up a page of all commands I used to easily look and for reminders. I used AI to help problem solve a few problems I had aswell as researching the topics that I was struggling to understand.
+I think that overall, this lab was pretty straightforward for the most part. Originally, when starting, I did not read anything and created the user account, and then tried to update Linux, but it did not work because I obviously had to connect the system to the network. Through this lab, I was able to find a lot of websites pertaining to bash and Linux commands. It got me thinking that I should start up a page of all commands I used to easily look up and for reminders. I used AI to help problem-solve a few problems I had as well as researching the topics that I was struggling to understand.
+
+What is a Wheel Group
+One thing that I did not know about but was curious about was what a wheel group is and its purpose. After some research, it looks like it's a convenient way to give users access to administrator levels simply because they are in the wheel group. It gives access to the su and sudo commands as well.
 
 
 *** 
