@@ -6,11 +6,19 @@ This lab is very simple, so the tech journal might be a little light, but I will
 
 ***
 ## Useful commands
-Creates a user account, gives password, then adds the user to the wheel group
+
 ```bash
+
+Changes the hostname
+
+sudo hostnamectl set-hostname dhcp01-jacob
+
+
+Creates a user account, gives password, then adds the user to the wheel group
 sudo useradd -m username
 passwd username
 usermod -aG wheel username
+
 ```
 ## Steps In Lab-03 | 
 
