@@ -38,7 +38,7 @@ After connecting, ping google.com to test, then create a PTR record and an A rec
 
 ***
 
-## Things I did not know 
+## Commands I did not know 
 
 df Command
 ```bash
