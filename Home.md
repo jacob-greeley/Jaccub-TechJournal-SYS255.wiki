@@ -21,6 +21,7 @@ Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from
 * [[Linux]]
 
 # Week 4: DHCP
+* [[Class Notes Week 4]]
 
 # Week 5: ADDS
 
