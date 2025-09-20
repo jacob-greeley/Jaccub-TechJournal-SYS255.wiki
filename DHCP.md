@@ -21,10 +21,100 @@ Install PuTTY
 ### Step 2 | Configuring DHCP
 
 Useful Command
+
+Installing DHCP server package
 ```bash
+sudo yum update -y
+sudo yum install dhcp-server -y
+
+```
+Configuring DHCP Services
+```bash
+sudo -i
+cd /etc/dhcp/
+cp dhcpd.conf dhcpd.conf.bak
+vi dhcpd.conf
+```
+
+Inside of dhcpd.conf
+```bash
+# Global settings
+option domain-name "jacob.local";
+option domain-name-servers 10.0.5.2;
+default-lease-time 3600;
+max-lease-time 14400;
+
+# Subnet declaration
+subnet 10.0.5.0 netmask 255.255.255.0 {
+    range 10.0.5.10 10.0.5.50;
+    option routers 10.0.5.1;
+    option broadcast-address 10.0.5.255;
+}
+```
+One thing to note is that the Global settings can be either outside or inside the Subnet declaration
+
+To leave Vi Editor and save and quit
+
+1. Press Esc
+
+2. Type :wq
+
+3. Press Enter
+
+```bash
+i = Insert mode (start typing)
+Esc = Command mode
+:wq = Write and quit
+:q! = Quit without saving
+```
+
+### Step 3 | Start and Enable DHCP Services
+
+```bash
+sudo systemctl start dhcpd
+
+sudo systemctl status dhcpd (If you run into errors check the syntax of the dhcpd.conf file)
+
+cat /etc/dhcp/dhcpd.conf - To check for errors
+
+sudo enable dhcpd
+
+sudo systemctl is-enabled dhcpd
 
 
 ```
+
+### Part 4 | Configuring Firewall
+
+```bash
+firewall-cmd --list-all
+
+firewall-cmd --add-service=dhcp --permanent
+
+firewall-cmd --reload
+
+firewall-cmd --list-all - to verify DHCP service is added
+
+```
+
+Leave root after this
+
+### Part 5 | Configuring Windows 10 CLient
+
+Go into WKS01 as privileged user
+
+Get to the Ethernet adapter
+
+Change the Properties 
+
+Select "Obtain an IP address automatically"
+
+Select "Obtain DNS server address automatically"
+
+Click Okay Twice
+
+**Everything should be set up now! If not Jeastman wont be happy**
+
 
 
 ***
