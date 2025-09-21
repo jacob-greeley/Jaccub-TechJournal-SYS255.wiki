@@ -1,5 +1,7 @@
 ## Overview
 
+In this lab, I created 4 total users and added them to their proper groups. I also added correct permissions to directories and files.
+
 
 ## Commands and Other Information
 
