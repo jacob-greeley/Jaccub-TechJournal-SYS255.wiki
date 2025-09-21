@@ -124,7 +124,7 @@ Click Okay Twice
 DHCP Nak (DHCP Negative Acknowledgement)
 
 DHCP servere sends this packet to client refusing request for configuration parameters. THe following screenshot shows the DHCPNAK packet that is coming from the DHCP server after attaching the client to a network that is different. The client was assigned an IP address from 192.168.1.0/24 subnet before joining this new network, it desired to keep its old IP address so it requested its old IP address from 192.168.1.0/24 subnet. Since the server was'nt configured for that subnet, it did not hand over the requested IP address and sent a DHCPNAK packet to the client
-<img width="1498" height="1196" alt="image" src="https://github.com/user-attachments/assets/6e3a8f0f-0acf-405f-ab07-a3ffea4e2291" />
+<img width="749" height="568" alt="image" src="https://github.com/user-attachments/assets/6e3a8f0f-0acf-405f-ab07-a3ffea4e2291" />
 
 
 
