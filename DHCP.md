@@ -129,9 +129,15 @@ DHCP servere sends this packet to client refusing request for configuration para
 
 DHCP Decline
 
-The DHCP client sends it to the server indicating configuration parameters are invaild. It is mostly used when there is a conflict, which can be detected by either DHCP servers or clients to determine if an IP address is already being used on the network before leasing or using the address. The DHCP client computers running WIndows that obtain an IP address use a gratuitous ARP request to perform client-based conflict detection before completing configuratuon and use of a server offered IP address. If the client does detect a conflict, it will send a DHCP decline packet (DHCPDECLINE) to the server. The conflict can also be detected by the server pinging the IP address before handing it over to a client. THe following screenshot shows that the client found there was a conflict and notified the server with the DHCP decline packet.
+The DHCP client sends it to the server indicating configuration parameters are invaild. It is mostly used when there is a conflict, which can be detected by either DHCP servers or clients to determine if an IP address is already being used on the network before leasing or using the address. The DHCP client computers running WIndows that obtain an IP address use a gratuitous ARP request to perform client-based conflict detection before completing configuratuon and use of a server offered IP address. If the client does detect a conflict, it will send a DHCP decline packet (DHCPDECLINE) to the server. The conflict can also be detected by the server pinging the IP address before handing it over to a client. The following screenshot shows that the client found there was a conflict and notified the server with the DHCP decline packet.
 
 <img width="750" height="798" alt="image" src="https://github.com/user-attachments/assets/f67a61e1-3ee9-48d7-b707-c1836562405b" />
+
+
+DHCP Inform
+
+This message is sent by the DHCP client to obtain other network configuration parameters such as the gateway address and DNS server address after the client has already optained an IP address. It is useful in situations where you assigned the IP address manually but do not know information like domain name, dns suffix, IP address, etc. The following picture shows that the client asked the DHCP server for more information.
+<img width="525" height="592" alt="image" src="https://github.com/user-attachments/assets/f85cb56a-d79c-44a5-bb57-b9e839b1019d" />
 
 
 
