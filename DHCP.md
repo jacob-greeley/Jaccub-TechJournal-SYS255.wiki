@@ -140,6 +140,12 @@ This message is sent by the DHCP client to obtain other network configuration pa
 <img width="525" height="592" alt="image" src="https://github.com/user-attachments/assets/f85cb56a-d79c-44a5-bb57-b9e839b1019d" />
 
 
+Rouge DHCP Server
+
+What is it? it is a server that is not authorized to provide IP addresses to devices on your network. It is usually introduced to the network accidentally. WHen a rouge DHCP server exists in the network, some of the client might be unable to browse the web or have access to other network resources. This happens when it is introduced to the network by accident, if it was introduced with malicious intent the attacker can pose a great threat to the network.
+<img width="574" height="319" alt="image" src="https://github.com/user-attachments/assets/d4ceb871-7afe-409a-bb5e-41ab304683af" />
+
+
 
 
 
