@@ -1,5 +1,7 @@
 ### Overview
 
+In this lab I secured SSH from remote root access to protect the system from someone attempting to log into root through SSH.
+
 
 ### Steps to Secure SSH from remote root access
 
