@@ -38,17 +38,16 @@ vi dhcpd.conf
 
 Inside of dhcpd.conf
 ```bash
-# Global settings
-option domain-name "jacob.local";
-option domain-name-servers 10.0.5.2;
+
 default-lease-time 3600;
 max-lease-time 14400;
-
 # Subnet declaration
 subnet 10.0.5.0 netmask 255.255.255.0 {
-    range 10.0.5.10 10.0.5.50;
     option routers 10.0.5.1;
-    option broadcast-address 10.0.5.255;
+    option subnet-mask 255.255.255.0;
+    option domain-name "Jacob.local";
+    option domain-name-servers 10.0.5.5;
+    range 10.0.5.101 10.0.5.125;
 }
 ```
 One thing to note is that the Global settings can be either outside or inside the Subnet declaration
