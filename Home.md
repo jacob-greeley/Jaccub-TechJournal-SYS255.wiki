@@ -27,6 +27,7 @@ Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from
 * [[Securing SSH]]
 
 # Week 5: ADDS
+* [[Lab 05| AD-DS]]
 
 # Week 6: Assessment
 
