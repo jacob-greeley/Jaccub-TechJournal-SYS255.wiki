@@ -182,3 +182,4 @@ Test internet connectivity.
 ## Network Diagram
 
 <img width="1260" height="605" alt="image" src="https://github.com/user-attachments/assets/d8b17c57-b1b4-4c86-b22c-badc65611794" />
+This shows what the Network looks like all set up.
