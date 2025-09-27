@@ -38,6 +38,7 @@ Show PowerShell version | $PSVersionTable.PSVersion
 
 ```
 
+Rocky Linux
 ```bash
 
 Show current directory | pwd
@@ -73,7 +74,7 @@ wks01-jacob → 10.0.5.101
 ***
 
 #### 1. Active Directory Server (ad01-jacob)
-
+```
 Role: Domain Controller + DNS
 
 Install AD DS role:
@@ -99,9 +100,9 @@ Subnet Mask: 255.255.255.0
 Gateway: 10.0.5.2
 
 DNS: 10.0.5.5 (itself).
-
+```
 #### 2. DHCP Server (dhcp01-jacob)
-
+```
 Role: Assign IPs automatically.
 
 Install DHCP Server role.
@@ -125,9 +126,9 @@ DNS Server: 10.0.5.5
 Lease duration: 8 days (default).
 
 Exclude IPs already assigned to servers/firewall (e.g., .1-.10).
-
+```
 #### 3. Firewall (fw01-jacob)
-
+```
 Role: Default Gateway + Network Security.
 
 Set static IP:
@@ -149,9 +150,9 @@ Security policies:
 Allow outbound workstation traffic.
 
 Restrict inbound to only required services (RDP, management, etc.).
-
+```
 #### 4. Workstation (wks01-jacob)
-
+```
 Role: Domain-joined client.
 
 Network config (auto via DHCP):
@@ -177,6 +178,7 @@ Log in with AD user account.
 Test DNS resolution (ping ad01-jacob).
 
 Test internet connectivity.
+```
 ## Network Diagram
 
 <img width="1260" height="605" alt="image" src="https://github.com/user-attachments/assets/d8b17c57-b1b4-4c86-b22c-badc65611794" />
