@@ -212,5 +212,11 @@ To confirm everything is working:
 - Always remove "Everyone" group to maintain proper security
 - Test with multiple user accounts to validate permission configurations
 ---
+## Learning
+This section is just for things I found interesting
+
+File Server
+A file server is a central computer that is within a network that stores, manages, and provides access to digital files for other connected devices or users. It lets multiple users save, retrieve, share, and collaborate on files securely from different locations across the network. The main use I can find for this is convenience. It allows users to all see the same thing (If they have the same permissions), which is also good for computers that might not have a lot of storage on them by themselves. This is kinda like a local Google Drive that is within the network. 
+---
 ## Links Used
 - [Claude AI](https://claude.ai/share/896af2d4-8cad-44cc-95a4-6a916fd364c0)
