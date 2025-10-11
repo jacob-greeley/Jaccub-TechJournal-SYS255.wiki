@@ -1,9 +1,9 @@
 # Server Core - Remote Administrator Tools
 
-This lab demonstrates setting up a Windows Server Core file server managed remotely using RSAT and Active Directory.
+## Overview
+In this lab, you will set up a Windows Server Core file server (FS01), configure remote management from AD02, create user groups and shares, and test access from a client (WSK02). The lab uses three VMs and focuses on basic file sharing, permissions, and group policy drive mapping.
 
 ## Prerequisites
-
 - **Three VMs configured:**
   - **AD02:** Windows Server (GUI) - Domain Controller for `ad.example.com`
   - **FS01:** Windows Server Core - File server (fresh install)
@@ -125,7 +125,6 @@ This lab demonstrates setting up a Windows Server Core file server managed remot
 **On AD02, configure Group Policy:**
 
 1. Open **Group Policy Management Console**
-
 2. **Create new GPO:**
    - Right-click the domain → Create a GPO in this domain, and Link it here
    - Name: `Map Sales Drive for Alice`
