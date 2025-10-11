@@ -206,33 +206,7 @@ To confirm everything is working:
 3. **Confirm drive works functionally:**
    - As Alice, create a new file on the S: drive
    - The file should appear in `\\FS01\Sales`
-### Troubleshooting Common Issues
-**Problem: S: drive doesn't appear for Alice**
-- **Solution 1:** Make sure WSK02 is properly joined to the domain
-- **Solution 2:** Run `gpupdate /force` and fully log out/log back in (restart if needed)
-- **Solution 3:** Check that the Sales-Users group in Item-Level Targeting matches exactly
-- **Solution 4:** Run `gpresult /r` to see if the GPO is being applied to Alice
-- **Solution 5:** Ensure the GPO is linked to the domain or OU containing WSK02
-- **Solution 6:** Verify Alice is a member of the Sales-Users group in Active Directory
-**Problem: S: drive appears but shows an error or red X**
-- **Solution 1:** Verify Alice is a member of Sales-Users group in Active Directory
-- **Solution 2:** Check share permissions on FS01 include Sales-Users
-- **Solution 3:** Confirm FS01 is online and reachable (ping FS01 from WSK02)
-- **Solution 4:** Verify the path `\\FS01\Sales` is correct and accessible
-**Problem: Bob can see the S: drive (he shouldn't)**
-- **Solution 1:** Verify Item-Level Targeting is enabled and configured for "Security Group = Sales-Users"
-- **Solution 2:** Check that you're editing the correct GPO
-- **Solution 3:** Run `gpupdate /force` as Bob and log out/log back in
-- **Solution 4:** Confirm Bob is NOT a member of Sales-Users group in Active Directory
-**Problem: Changes aren't taking effect**
-- **Solution 1:** Group Policy can take up to 90 minutes to apply naturally - use `gpupdate /force`
-- **Solution 2:** Always fully log out and log back in after running gpupdate
-- **Solution 3:** Restart WSK02 to ensure a clean policy refresh
-- **Solution 4:** Check that the GPO status is not set to "Disabled"
-**Problem: gpupdate shows errors**
-- **Solution 1:** Verify network connectivity between WSK02 and AD02
-- **Solution 2:** Ensure DNS is configured correctly on WSK02 (pointing to AD02)
-- **Solution 3:** Confirm WSK02 can reach AD02: `ping AD02`
+
 ---
 ## Key Points
 - **Server Core** is managed remotely using tools like Server Manager and RSAT
