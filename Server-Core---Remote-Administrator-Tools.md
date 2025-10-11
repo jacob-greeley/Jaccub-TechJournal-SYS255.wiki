@@ -90,40 +90,31 @@ In this lab, I set up a Windows Server Core file server (FS01), configure remote
    - **Expected:** Bob receives "Access Denied" error
 ---
 ## Part 6: Map Network Drive with Group Policy
-
 ### What is Group Policy?
 **Group Policy** is a Windows Server feature that lets administrators centrally configure settings for users and computers across a domain. Instead of manually setting up each user's computer, you create policies that automatically apply settings when users log in.
-
 ### What are Group Policy Preferences?
 **Group Policy Preferences (GPP)** extends Group Policy to configure settings that users can change (unlike strict policies that lock settings). **Drive Maps** is a GPP feature that automatically connects network shares as drive letters (like S: or Z:) when users log in.
-
 ### Why Use GPP for Drive Mapping?
 - **Automation:** Drives appear automatically - users don't need to map them manually
 - **Consistency:** Everyone gets the same drive letter for the same share
-- **Targeting:** You can control exactly who gets which drives (we'll map S: only for Alice)
+- **Targeting:** You can control exactly who gets which drives (we'll map S: only for members of Sales-Users group)
 - **Persistence:** The drive reconnects every time the user logs in
-
 ### Step-by-Step Configuration
-
 **On AD02, configure Group Policy:**
-
 #### Step 1: Open Group Policy Management Console
 1. Press **Windows Key** and type "Group Policy Management"
 2. Click **Group Policy Management** to open the console
 3. In the left pane, expand **Forest** → **Domains** → **ad.example.com**
-
 #### Step 2: Create a New Group Policy Object (GPO)
 1. Right-click on **ad.example.com** (your domain name)
 2. Select **Create a GPO in this domain, and Link it here...**
 3. In the dialog box:
-   - Name: `Map Sales Drive for Alice`
+   - Name: `Map Sales Drive for Sales-Users`
    - Click **OK**
 4. You should now see your new GPO listed under the domain
-
-**Note:** Linking the GPO to the domain means it will apply to all users in the domain, but we'll use targeting to limit it to just Alice.
-
+**Note:** Linking the GPO to the domain means it will apply to all users in the domain, but we'll use targeting to limit it to members of the Sales-Users group.
 #### Step 3: Edit the GPO to Add Drive Mapping
-1. In Group Policy Management, find your new GPO: **Map Sales Drive for Alice**
+1. In Group Policy Management, find your new GPO: **Map Sales Drive for Sales-Users**
 2. Right-click it and select **Edit**
 3. A new window opens: **Group Policy Management Editor**
 4. Navigate through the left pane:
@@ -131,14 +122,11 @@ In this lab, I set up a Windows Server Core file server (FS01), configure remote
    - Expand **Preferences** (not Policies)
    - Expand **Windows Settings**
    - Click on **Drive Maps**
-
 **Why User Configuration?** Drive mappings are user-specific settings, not computer settings. Different users on the same computer should see different drives.
-
 #### Step 4: Create the Mapped Drive
 1. In the right pane (should be empty), right-click in the blank space
 2. Select **New** → **Mapped Drive**
 3. A properties window appears. Configure these settings:
-
 **General tab:**
 - **Action:** Select **Create** from dropdown
   - *This creates a new drive mapping*
@@ -151,29 +139,24 @@ In this lab, I set up a Windows Server Core file server (FS01), configure remote
 - **Drive Letter:** Select **S:** from the dropdown
   - *You can pick any available letter*
 - **Show this drive / Hide this drive:** Leave as "Show this drive"
-
 #### Step 5: Set Item-Level Targeting (Critical Step)
-**This is the most important part** - it ensures only Alice gets the drive, not Bob or other users.
-
+**This is the most important part** - it ensures only members of Sales-Users group get the drive, not users outside the group.
 1. Still in the Mapped Drive Properties window, click the **Common** tab at the top
 2. Find the checkbox labeled **Item-level targeting**
 3. Check this box - a new button appears: **Targeting...**
 4. Click the **Targeting...** button
 5. A new window opens: **Targeting Editor**
 6. Click the **New Item** button (dropdown arrow)
-7. From the dropdown menu, select **User**
-8. In the User field that appears, type: `Alice`
-   - *You can also use the full username like `ad\Alice` if needed*
+7. From the dropdown menu, select **Security Group**
+8. In the Group field that appears, type: `Sales-Users`
+   - *You can also use the browse button to select the group from Active Directory*
+   - *The full path would be: `ad\Sales-Users`*
 9. Click **OK** to close the Targeting Editor
 10. Click **OK** to close the Mapped Drive Properties
 11. Close the Group Policy Management Editor window
-
-**What just happened?** You created a rule that says "Only create this drive mapping if the logged-in user is Alice." Bob and other users won't see this drive.
-
+**What just happened?** You created a rule that says "Only create this drive mapping if the logged-in user is a member of the Sales-Users security group." Since Alice is a member of Sales-Users, she will get the drive. Bob is not a member, so he won't see this drive.
 ### Step 6: Force Group Policy Update and Test
-
 **On WSK02 - Testing with Alice:**
-
 1. **Log in to WSK02 as Alice** (domain\Alice)
 2. Once logged in, open **Command Prompt** or **PowerShell**
 3. Type this command and press Enter:
@@ -188,15 +171,12 @@ In this lab, I set up a Windows Server Core file server (FS01), configure remote
 8. Look in the left navigation pane under **This PC**
 9. **Expected Result:** You should see a new drive labeled **"Sales Drive (S:)"**
 10. Click on the S: drive - it should open the Sales folder with Alice's test file inside
-
 **Understanding what happened:**
 - When Alice logged in, Windows checked for Group Policies
-- The GPO "Map Sales Drive for Alice" was processed
-- The item-level targeting checked: "Is this user Alice?" → Yes
+- The GPO "Map Sales Drive for Sales-Users" was processed
+- The item-level targeting checked: "Is this user a member of Sales-Users?" → Yes
 - The drive mapping was created and connected to `\\FS01\Sales`
-
 **On WSK02 - Testing with Bob:**
-
 1. **Log out as Alice**
 2. **Log in to WSK02 as Bob** (domain\Bob)
 3. Open **Command Prompt** and run:
@@ -208,69 +188,58 @@ In this lab, I set up a Windows Server Core file server (FS01), configure remote
 6. Look in the left navigation pane under **This PC**
 7. **Expected Result:** There should be **NO S: drive** visible
 8. If Bob tries to manually navigate to `\\FS01\Sales`, he should get "Access Denied"
-
 **Understanding what happened:**
 - When Bob logged in, Windows checked for Group Policies
-- The GPO "Map Sales Drive for Alice" was processed
-- The item-level targeting checked: "Is this user Alice?" → No
+- The GPO "Map Sales Drive for Sales-Users" was processed
+- The item-level targeting checked: "Is this user a member of Sales-Users?" → No
 - The drive mapping was **not** created for Bob
-
 ### Verification Steps
-
 To confirm everything is working:
-
 1. **Check GPO applied to Alice:**
    - Log in as Alice on WSK02
    - Open Command Prompt
    - Run: `gpresult /r`
-   - Look under "Applied Group Policy Objects" - you should see "Map Sales Drive for Alice"
-
+   - Look under "Applied Group Policy Objects" - you should see "Map Sales Drive for Sales-Users"
 2. **Check drive exists for Alice:**
    - In Command Prompt as Alice, type: `net use`
    - You should see S: connected to `\\FS01\Sales`
-
 3. **Confirm drive works functionally:**
    - As Alice, create a new file on the S: drive
    - The file should appear in `\\FS01\Sales`
-
 ### Troubleshooting Common Issues
-
 **Problem: S: drive doesn't appear for Alice**
 - **Solution 1:** Make sure WSK02 is properly joined to the domain
 - **Solution 2:** Run `gpupdate /force` and fully log out/log back in (restart if needed)
-- **Solution 3:** Check that Alice's username in Item-Level Targeting matches exactly
+- **Solution 3:** Check that the Sales-Users group in Item-Level Targeting matches exactly
 - **Solution 4:** Run `gpresult /r` to see if the GPO is being applied to Alice
 - **Solution 5:** Ensure the GPO is linked to the domain or OU containing WSK02
-
+- **Solution 6:** Verify Alice is a member of the Sales-Users group in Active Directory
 **Problem: S: drive appears but shows an error or red X**
 - **Solution 1:** Verify Alice is a member of Sales-Users group in Active Directory
 - **Solution 2:** Check share permissions on FS01 include Sales-Users
 - **Solution 3:** Confirm FS01 is online and reachable (ping FS01 from WSK02)
 - **Solution 4:** Verify the path `\\FS01\Sales` is correct and accessible
-
 **Problem: Bob can see the S: drive (he shouldn't)**
-- **Solution 1:** Verify Item-Level Targeting is enabled and configured for "User = Alice"
+- **Solution 1:** Verify Item-Level Targeting is enabled and configured for "Security Group = Sales-Users"
 - **Solution 2:** Check that you're editing the correct GPO
 - **Solution 3:** Run `gpupdate /force` as Bob and log out/log back in
-
+- **Solution 4:** Confirm Bob is NOT a member of Sales-Users group in Active Directory
 **Problem: Changes aren't taking effect**
 - **Solution 1:** Group Policy can take up to 90 minutes to apply naturally - use `gpupdate /force`
 - **Solution 2:** Always fully log out and log back in after running gpupdate
 - **Solution 3:** Restart WSK02 to ensure a clean policy refresh
 - **Solution 4:** Check that the GPO status is not set to "Disabled"
-
 **Problem: gpupdate shows errors**
 - **Solution 1:** Verify network connectivity between WSK02 and AD02
 - **Solution 2:** Ensure DNS is configured correctly on WSK02 (pointing to AD02)
 - **Solution 3:** Confirm WSK02 can reach AD02: `ping AD02`
-
 ---
 ## Key Points
 - **Server Core** is managed remotely using tools like Server Manager and RSAT
 - **sconfig** is the primary tool for initial Server Core configuration
 - **Share permissions** control network access; **NTFS permissions** control file-system access
 - **Effective permissions** = most restrictive between Share and NTFS
-- **Group Policy Preferences** automate drive mappings with targeting for specific users
+- **Group Policy Preferences** automate drive mappings with targeting for specific users or groups
 - Always remove "Everyone" group to maintain proper security
 - Test with multiple user accounts to validate permission configurations
 ##
