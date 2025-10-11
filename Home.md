@@ -19,7 +19,7 @@ This resource is designed to:
 ### Week 1: Course Overview and Lab Prep
 * [[Class Notes Week 1]]
 * [[Remote Access Spot Check]]
-* [[Lab 01 - Environment Setup|Lab 01]]
+* [[Lab 01 | Environment Setup|Lab 01]]
 * [[DNS Reading/Quiz Notes]]
 
 ### Week 2: DNS and the ADDS Role
