@@ -32,7 +32,10 @@ Welcome to the JG-TechJournal-SYS255 wiki! This will show my labs and notes from
 
 # Week 6: Assessment
 
+Did Good
+
 # Week 7: Server Core and File Services
+* [[Lab 06| Server Core / Remote Administrator Tools]]
 
 # Week 8: Apache
 
