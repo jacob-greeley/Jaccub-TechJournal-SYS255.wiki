@@ -214,5 +214,3 @@ To confirm everything is working:
 ---
 ## Links Used
 - [Claude AI](https://claude.ai/share/896af2d4-8cad-44cc-95a4-6a916fd364c0)
-- [Microsoft Docs: Group Policy Preferences Drive Maps](https://learn.microsoft.com/en-us/windows/client-management/using-group-policy-preferences)
-- (Petri IT Knowledgebase: Map Network Drives with Group Policy](https://petri.com/map-network-drives-gpo)
