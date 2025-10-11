@@ -1,7 +1,6 @@
 # Server Core - Remote Administrator Tools
 ## Overview
 In this lab, I set up a Windows Server Core file server (FS01), configure remote management from AD02, create user groups and shares, and test access from a client (WSK02).
-
 ---
 ## Part 1: Setup FS01 (Server Core)
 **On FS01 console:**
@@ -200,7 +199,6 @@ To confirm everything is working:
 3. **Confirm drive works functionally:**
    - As Alice, create a new file on the S: drive
    - The file should appear in `\\FS01\Sales`
-
 ---
 ## Key Points
 - **Server Core** is managed remotely using tools like Server Manager and RSAT
@@ -210,4 +208,8 @@ To confirm everything is working:
 - **Group Policy Preferences** automate drive mappings with targeting for specific users or groups
 - Always remove "Everyone" group to maintain proper security
 - Test with multiple user accounts to validate permission configurations
-##
+---
+## Links Used
+- **Claude AI** - https://claude.ai
+- **Microsoft Docs: Group Policy Preferences Drive Maps** - https://learn.microsoft.com/en-us/windows/client-management/using-group-policy-preferences
+- **Petri IT Knowledgebase: Map Network Drives with Group Policy** - https://petri.com/map-network-drives-gpo
