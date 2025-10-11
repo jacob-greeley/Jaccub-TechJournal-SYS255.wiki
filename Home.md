@@ -46,7 +46,7 @@ This resource is designed to:
 * Assessment Completed
 
 ### Week 7: Server Core and File Services
-* [[Lab 06 - Server Core / Remote Administrator Tools|Lab 06]]
+* [[Lab 06 | Server Core   Remote Administrator Tools]]
 
 ### Week 8: Apache Web Server
 * Coming Soon
