@@ -1,13 +1,7 @@
 # Server Core - Remote Administrator Tools
 ## Overview
 In this lab, I set up a Windows Server Core file server (FS01), configure remote management from AD02, create user groups and shares, and test access from a client (WSK02).
-## Prerequisites
-- **Three VMs configured:**
-  - **AD02:** Windows Server (GUI) - Domain Controller for `ad.example.com`
-  - **FS01:** Windows Server Core - File server (fresh install)
-  - **WSK02:** Windows 10/11 - Client workstation
-- **Network:** All machines on same subnet with DNS pointing to AD02
-- **Credentials:** Domain admin account
+
 ---
 ## Part 1: Setup FS01 (Server Core)
 **On FS01 console:**
