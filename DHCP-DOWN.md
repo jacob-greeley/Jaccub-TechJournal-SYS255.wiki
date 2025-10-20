@@ -10,7 +10,8 @@ Set-DhcpServerv4OptionValue -ScopeId 10.0.5.0 -Router 10.0.5.1
 Set-DhcpServerv4OptionValue -ScopeId 10.0.5.0 -DnsServer 10.0.5.6
 Set-DhcpServerv4OptionValue -ScopeId 10.0.5.0 -DnsDomain "jacob.local"
 Set-DhcpServerv4Scope -ScopeId 10.0.5.0 -State Active
-```bash
+```
+
 
 **On AD make sure you install DHCP as a feature not a role**
 
