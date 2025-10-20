@@ -49,7 +49,7 @@ This resource is designed to:
 * [[Lab 06 | Server Core   Remote Administrator Tools]]
 
 ### Week 8: Apache Web Server
-* Coming Soon
+* [[DHCP DOWN]]
 
 ### Week 9: Bash Scripting
 * Coming Soon
