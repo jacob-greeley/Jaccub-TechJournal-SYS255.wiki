@@ -34,13 +34,13 @@ This resource is designed to:
 
 ### Week 4: DHCP
 * [[Class Notes Week 4]]
-* [[Lab 04 - DHCP|Lab 04]]
+* [[Lab 04]]
 * [[Linux File Permissions]]
 * [[Securing SSH]]
 
 ### Week 5: Active Directory Domain Services
 * [[Detailed Plan]]
-* [[Lab 05 - AD-DS|Lab 05]]
+* [[Lab 05 ]]
 
 ### Week 6: Mid-Term Assessment
 * Assessment Completed
