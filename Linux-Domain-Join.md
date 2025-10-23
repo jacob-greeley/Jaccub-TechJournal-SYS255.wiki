@@ -1,87 +1,58 @@
 # Linux Domain Join using realmd (Rocky Linux)
-
 This guide shows the commands needed to join a Rocky Linux machine to an Active Directory domain using realmd.
-
 ## Install Required Packages
-
 First, install the necessary packages for domain joining:
-
 ```bash
 sudo dnf install realmd sssd oddjob oddjob-mkhomedir adcli samba-common-tools krb5-workstation
 ```
-
 ## Discover the Domain
-
 Discover the Active Directory domain to verify connectivity:
-
 ```bash
-sudo realm discover domain.local
+sudo realm discover JACOB.LOCAL
 ```
-
-Replace `domain.local` with your actual domain name. This command will show domain information including required packages and configuration.
-
+Replace `JACOB.LOCAL` with your actual domain name. This command will show domain information including required packages and configuration.
 ## Join the Domain
+**Important:** The domain name must be specified in uppercase (e.g., JACOB.LOCAL) when running the join command.
 
 Join the Rocky Linux machine to the Active Directory domain:
-
 ```bash
-sudo realm join --user=administrator domain.local
+sudo realm join --user=administrator JACOB.LOCAL
 ```
-
 You will be prompted for the administrator password. The `--user` parameter specifies the domain administrator account.
 
 Alternatively, to join with a specific user and enable automatic ID mapping:
-
 ```bash
-sudo realm join --user=administrator domain.local --automatic-id-mapping
+sudo realm join --user=administrator JACOB.LOCAL --automatic-id-mapping
 ```
-
 ## Verify Domain Membership
-
 Check that the system has successfully joined the domain:
-
 ```bash
 sudo realm list
 ```
-
 This will display current domain configuration and membership status.
 
 Verify domain user authentication:
-
 ```bash
-id username@domain.local
+id username@JACOB.LOCAL
 ```
-
-Replace `username@domain.local` with an actual domain user account.
-
+Replace `username@JACOB.LOCAL` with an actual domain user account.
 ## Additional Configuration Commands
-
 ### Allow Specific Users or Groups
-
 Permit only certain domain users to login:
-
 ```bash
-sudo realm permit user@domain.local
+sudo realm permit user@JACOB.LOCAL
 ```
-
 Permit a domain group:
-
 ```bash
 sudo realm permit -g 'Domain Admins'
 ```
-
 ### Deny Access
-
 Revoke access for a specific user:
-
 ```bash
-sudo realm deny user@domain.local
+sudo realm deny user@JACOB.LOCAL
 ```
-
 ## Leave the Domain
-
 To remove the machine from the domain:
-
 ```bash
-sudo realm leave domain.local
+sudo realm leave JACOB.LOCAL
 ```
