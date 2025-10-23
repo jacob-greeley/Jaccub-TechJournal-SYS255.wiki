@@ -3,11 +3,6 @@
 ## Overview
 This guide provides step-by-step instructions for installing Apache HTTP Server on Rocky Linux, configuring the service to start automatically, and setting up firewall rules using `firewall-cmd` to allow HTTP and HTTPS traffic.
 
-## Prerequisites
-- Rocky Linux system with root or sudo privileges
-- Active internet connection
-- Terminal access
-
 ---
 
 ## Step 1: Install Apache HTTP Server
