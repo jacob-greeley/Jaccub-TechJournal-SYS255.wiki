@@ -130,10 +130,3 @@ Ensure you used the `--permanent` flag and ran `--reload`:
 sudo firewall-cmd --permanent --add-service=http
 sudo firewall-cmd --reload
 ```
-
----
-
-## Additional Resources
-- [Rocky Linux Documentation](https://docs.rockylinux.org/)
-- [Apache HTTP Server Documentation](https://httpd.apache.org/docs/)
-- [firewalld Documentation](https://firewalld.org/documentation/)
