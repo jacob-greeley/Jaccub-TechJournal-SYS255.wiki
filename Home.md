@@ -40,7 +40,7 @@ This resource is designed to:
 
 ### Week 5: Active Directory Domain Services
 * [[Detailed Plan]]
-* [[Lab 05 ]]
+
 
 ### Week 6: Mid-Term Assessment
 * Assessment Completed
@@ -50,6 +50,8 @@ This resource is designed to:
 
 ### Week 8: Apache Web Server
 * [[DHCP DOWN]]
+* [[Linux Domain Join]]
+* [[Apache Installation and firewall-cmd configuration]]
 
 ### Week 9: Bash Scripting
 * Coming Soon
