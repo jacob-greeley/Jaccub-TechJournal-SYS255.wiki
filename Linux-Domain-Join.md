@@ -12,17 +12,17 @@ sudo realm discover JACOB.LOCAL
 ```
 Replace `JACOB.LOCAL` with your actual domain name. This command will show domain information including required packages and configuration.
 ## Join the Domain
-**Important:** The domain name must be specified in uppercase (e.g., JACOB.LOCAL) when running the join command.
+**Important Note:** Both the username AND domain MUST be in ALL CAPITAL LETTERS (e.g., JACOB.GREELEY-ADM@JACOB.LOCAL and JACOB.LOCAL) when running the join command. This is required for proper authentication.
 
 Join the Rocky Linux machine to the Active Directory domain:
 ```bash
-sudo realm join --user=administrator JACOB.LOCAL
+sudo realm join --user=JACOB.GREELEY-ADM@JACOB.LOCAL JACOB.LOCAL
 ```
 You will be prompted for the administrator password. The `--user` parameter specifies the domain administrator account.
 
-Alternatively, to join with a specific user and enable automatic ID mapping:
+Alternatively, to join with automatic ID mapping:
 ```bash
-sudo realm join --user=administrator JACOB.LOCAL --automatic-id-mapping
+sudo realm join --user=JACOB.GREELEY-ADM@JACOB.LOCAL JACOB.LOCAL --automatic-id-mapping
 ```
 ## Verify Domain Membership
 Check that the system has successfully joined the domain:
