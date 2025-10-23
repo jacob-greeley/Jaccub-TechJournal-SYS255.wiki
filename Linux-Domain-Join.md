@@ -1,19 +1,13 @@
-# Linux Domain Join using realmd
+# Linux Domain Join using realmd (Rocky Linux)
 
-This guide shows the commands needed to join a Linux machine to an Active Directory domain using realmd.
+This guide shows the commands needed to join a Rocky Linux machine to an Active Directory domain using realmd.
 
 ## Install Required Packages
 
 First, install the necessary packages for domain joining:
 
 ```bash
-sudo yum install realmd sssd oddjob oddjob-mkhomedir adcli samba-common-tools krb5-workstation
-```
-
-For Debian/Ubuntu systems:
-
-```bash
-sudo apt-get install realmd sssd sssd-tools adcli krb5-user packagekit samba-common-bin
+sudo dnf install realmd sssd oddjob oddjob-mkhomedir adcli samba-common-tools krb5-workstation
 ```
 
 ## Discover the Domain
@@ -28,7 +22,7 @@ Replace `domain.local` with your actual domain name. This command will show doma
 
 ## Join the Domain
 
-Join the Linux machine to the Active Directory domain:
+Join the Rocky Linux machine to the Active Directory domain:
 
 ```bash
 sudo realm join --user=administrator domain.local
@@ -36,7 +30,7 @@ sudo realm join --user=administrator domain.local
 
 You will be prompted for the administrator password. The `--user` parameter specifies the domain administrator account.
 
-Alternatively, to join with a specific user and enable home directory creation:
+Alternatively, to join with a specific user and enable automatic ID mapping:
 
 ```bash
 sudo realm join --user=administrator domain.local --automatic-id-mapping
